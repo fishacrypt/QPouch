@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "QPouch – Community Wallet for QMS Testnet",
-  "version": "0.2.0",
-  "description": "Unofficial community wallet for the QMS Testnet. Self-custody, encrypted on your device, connects to dApps.",
+  "name": "QPouch – Multichain, Post-Quantum-Ready Wallet",
+  "version": "1.1.0",
+  "description": "Community self-custody wallet: QMS Testnet first, custom EVM networks, post-quantum key accounts and multisig. Encrypted on your device.",
   "permissions": [
     "storage",
     "alarms"
@@ -16,7 +16,8 @@
     }
   },
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "background.js",
+    "type": "module"
   },
   "content_scripts": [
     {
@@ -42,7 +43,7 @@
     }
   ],
   "content_security_policy": {
-    "extension_pages": "script-src 'self'; object-src 'self'; connect-src https://rpc.testnet.qms.finance"
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src https: http://localhost:* http://127.0.0.1:*"
   },
   "minimum_chrome_version": "111",
   "icons": {

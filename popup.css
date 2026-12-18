@@ -42,3 +42,15 @@ dl{margin:10px 0 0;font-size:13.5px}dt{color:var(--mut);margin-top:8px}dd{margin
 
 body{min-width:360px}#app{max-width:none}
 .brand img{background:#f5f0fe;border-radius:10px;padding:4px}
+
+/* v1.0: network/account selectors, account-type badges, multisig progress */
+.row.wrap{flex-wrap:wrap;gap:8px}.pill{border:0;font-family:inherit;color:var(--ink);cursor:pointer}.pill:hover{background:var(--line)}.pill:disabled{opacity:.45;cursor:not-allowed}
+.pill.grow{flex:1;justify-content:flex-start;text-align:left}
+.badge{display:inline-block;font:700 10.5px 'Sora',sans-serif;letter-spacing:.04em;border-radius:6px;padding:2px 6px;margin-right:6px;background:var(--lav);color:var(--pd)}
+.b-eoa{background:#eef0f6;color:#44506b}.b-pq{background:#e3f6ee;color:#0b7a58}.b-multisig{background:#fff0d9;color:#8a5207}.b-smart{background:#e8eefc;color:#2d4fa3}
+.typeline{margin:10px 0 0;font-size:13px}.mut{color:var(--mut)}.small{font-size:12.5px}
+select{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;font:14px 'Sora',sans-serif;color:var(--ink);background:#fff}
+.card.inner{margin:10px 0 0;box-shadow:none;border:1.5px solid var(--line);padding:14px}
+.prog{height:7px;background:var(--lav);border-radius:99px;overflow:hidden;margin:10px 0 4px}.prog i{display:block;height:100%;background:var(--ok)}
+.pill+.pill{margin-left:0}.act .pill{flex-shrink:0}
+[hidden]{display:none!important}
